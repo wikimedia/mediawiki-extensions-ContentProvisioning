@@ -1,0 +1,21 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"contentprovisioning-desc": "فراہم تھئے صفحیاں دا جائزہ ݙیندی ہے تے منتظماں کوں مواد ہم آہنگ کرݨ دی اجازت ݙیندی ہے",
+	"contentprovisioning": "مواد فراہمی",
+	"right-contentprovisioning-viewspecialpage": "مواد مہیا کرݨ آلا خاص صفحہ ویکھو",
+	"action-contentprovisioning-viewspecialpage": "مواد فراہمی خاص صفحہ ݙیکھو",
+	"contentprovisioning-ui-overview-grid-section-page": "صفحہ",
+	"contentprovisioning-ui-overview-grid-section-in-sync": "ہم آہنگ ہے؟",
+	"contentprovisioning-ui-overview-grid-action-force-sync": "زبرستی ہم آہنگ کرو",
+	"contentprovisioning-ui-overview-grid-action-show-diff": "فرق ݙکھاؤ",
+	"contentprovisioning-diff-no-change": "مینی فیسٹ ورژن تے وکی صفحہ ورژن وچ کُئی فرق کائنی",
+	"contentprovisioning-ui-content-diff-title": "مواد فرق",
+	"contentprovisioning-ui-content-diff-headline-wiki-content": "وکی",
+	"contentprovisioning-ui-content-diff-headline-provisioner-content": "ریموٹ",
+	"contentprovisioning-ui-error-generic": "غلطی تھئی۔ مہربانی کرکے بعد وچ ٻہوں کوشش کرو۔",
+	"contentprovisioning-ui-sync-success": "صفحہ $1 کامیابی نال ہم آہنگ تھیا"
+}
